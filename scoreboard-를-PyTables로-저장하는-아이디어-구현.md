@@ -83,7 +83,7 @@ h5.close()
 
 앞에서 만든 파일을 읽어봅니다.
 
-```
+```python
 df = pd.read_hdf('test.h5', 'scoreboard')
 df
 ```
