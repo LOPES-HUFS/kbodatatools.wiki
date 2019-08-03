@@ -76,6 +76,28 @@ tab = h5.create_table('/', 'scoreboard', row_des, title='scoreboard', filters=fi
 
 tab
 
+for row in scoreboard:
+    tab.row['team'] = team_name[row['팀']]
+    tab.row['date'] = "20190511"
+    tab.row['1'] = chang_null_to_negative_number(row['1'])
+    tab.row['2'] = chang_null_to_negative_number(row['2'])
+    tab.row['3'] = chang_null_to_negative_number(row['3'])
+    tab.row['4'] = chang_null_to_negative_number(row['4'])
+    tab.row['5'] = chang_null_to_negative_number(row['5'])
+    tab.row['6'] = chang_null_to_negative_number(row['6'])
+    tab.row['7'] = chang_null_to_negative_number(row['7'])
+    tab.row['8'] = chang_null_to_negative_number(row['8'])
+    tab.row['9'] = chang_null_to_negative_number(row['9'])
+    tab.row['10'] =chang_null_to_negative_number(row['10'])
+    tab.row['11'] =  chang_null_to_negative_number(row['11'])
+    tab.row['12'] = chang_null_to_negative_number(row['12'])
+    tab.row['R'] = chang_null_to_negative_number(row['R'])
+    tab.row['H'] = chang_null_to_negative_number(row['H'])
+    tab.row['E'] = chang_null_to_negative_number(row['E'])
+    tab.row['B'] = chang_null_to_negative_number(row['B'])
+    tab.row.append()
+tab.flush()
+
 h5.close()
 ```
 
